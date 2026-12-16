@@ -31,6 +31,7 @@
 <p align="left">
   <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f63e78ec-0e7c-4cbc-8aad-7c9686e1dee5" />
   <img width="50" height="50" alt="Captura de tela 2026-12-16 150039" src="https://github.com/user-attachments/assets/d1e4bd5c-0b25-455b-b540-9f19e94e05a1" />
+  <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/6b9d026d-2236-4cf5-8d22-ca740d67b3c3" />
   <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/853fde29-f0d9-4c11-9c15-d2aa76973ab7" />
   <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/dbf1e1cb-842f-4305-8531-b1d7f3f921ae" />
   <img width="52" height="52" alt="Captura de tela 2026-12-16 150224" src="https://github.com/user-attachments/assets/53a38fe5-56e5-4f44-ac15-47892282b21b" />
